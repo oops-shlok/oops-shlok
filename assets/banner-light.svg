@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 446" role="img" aria-labelledby="t d">
+<title id="t">Shlok Upadhyay: I build GenAI systems, and help make them observable</title>
+<desc id="d">Illustration of an AI agent request drawn as a trace, with embeddings, retrieval, chat and tool spans.</desc>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:16px}
+.b{transform-box:fill-box;transform-origin:left;animation:g .7s cubic-bezier(.2,.8,.2,1) both}
+.n{animation:f .4s both}
+.p{animation:s 7s 3s linear infinite;opacity:0}
+@keyframes g{from{transform:scaleX(.35)}}
+@keyframes f{from{opacity:.35}}
+@keyframes s{0%{transform:translateX(0);opacity:.9}60%{transform:translateX(632px);opacity:.9}66%,100%{transform:translateX(632px);opacity:0}}
+@media (prefers-reduced-motion:reduce){.b,.n,.p{animation:none}}
+</style>
+<rect x=".5" y=".5" width="899" height="445" rx="14" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="36" y="72" font-size="44" font-weight="700" letter-spacing="-1" fill="#1f2328">Shlok Upadhyay</text>
+<text x="36" y="110" font-size="22" fill="#59636e">I build GenAI systems, and help make them observable.</text>
+<path d="M1 142H899V431a14 14 0 0 1-14 14H15a14 14 0 0 1-14-14Z" fill="#f6f8fa"/>
+<path d="M1 142H899" stroke="#d1d9e0"/>
+<text class="m" x="36" y="174" fill="#59636e">span</text>
+<path d="M232 160V424" stroke="#e3e8ed"/>
+<path d="M390 160V424" stroke="#e3e8ed"/>
+<path d="M548 160V424" stroke="#e3e8ed"/>
+<path d="M706 160V424" stroke="#e3e8ed"/>
+<path d="M864 160V424" stroke="#e3e8ed"/>
+<path class="p" d="M232 160V424" stroke="#1f2328" stroke-width="1.5"/>
+<text class="m" x="36" y="214" fill="#1f2328">invoke_agent</text>
+<rect class="b" style="animation-delay:0.2s" x="232.0" y="196" width="632.0" height="25" rx="5" fill="#425cc7"/>
+<text class="n" style="animation-delay:0.7s" x="243.0" y="213.5" font-size="15" font-weight="600" fill="#ffffff">one question in, one answer out</text>
+<path d="M42 224V244H54" fill="none" stroke="#d1d9e0" stroke-width="1.5"/>
+<text class="m" x="62" y="250" fill="#1f2328">embeddings</text>
+<rect class="b" style="animation-delay:0.5s" x="244.6" y="232" width="79.2" height="25" rx="5" fill="#0f7c8a"/>
+<text class="n" style="animation-delay:1.0s" x="255.6" y="249.5" font-size="15" font-weight="600" fill="#ffffff">vectors</text>
+<path d="M42 246V280H54" fill="none" stroke="#d1d9e0" stroke-width="1.5"/>
+<text class="m" x="62" y="286" fill="#1f2328">retrieval</text>
+<rect class="b" style="animation-delay:0.8s" x="326.8" y="268" width="167.6" height="25" rx="5" fill="#7a4fc4"/>
+<text class="n" style="animation-delay:1.3s" x="337.8" y="285.5" font-size="15" font-weight="600" fill="#ffffff">GraphRAG + FAISS</text>
+<path d="M42 282V316H54" fill="none" stroke="#d1d9e0" stroke-width="1.5"/>
+<text class="m" x="62" y="322" fill="#1f2328">chat</text>
+<rect class="b" style="animation-delay:1.1s" x="497.4" y="304" width="136.0" height="25" rx="5" fill="#425cc7"/>
+<text class="n" style="animation-delay:1.6s" x="508.4" y="321.5" font-size="15" font-weight="600" fill="#ffffff">plan</text>
+<path d="M42 318V352H54" fill="none" stroke="#d1d9e0" stroke-width="1.5"/>
+<text class="m" x="62" y="358" fill="#1f2328">execute_tool</text>
+<rect class="b" style="animation-delay:1.4s" x="636.5" y="340" width="98.1" height="25" rx="5" fill="#c2452f"/>
+<text class="n" style="animation-delay:1.9s" x="647.5" y="357.5" font-size="15" font-weight="600" fill="#ffffff">tool call</text>
+<path d="M42 354V388H54" fill="none" stroke="#d1d9e0" stroke-width="1.5"/>
+<text class="m" x="62" y="394" fill="#1f2328">chat</text>
+<rect class="b" style="animation-delay:1.7s" x="737.6" y="376" width="126.4" height="25" rx="5" fill="#425cc7"/>
+<text class="n" style="animation-delay:2.2s" x="748.6" y="393.5" font-size="15" font-weight="600" fill="#ffffff">stream</text>
+</svg>
