@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-Software Engineer at **Standard Chartered** in Bangalore, NIT Trichy '24. I build RAG and agent systems from the data pipeline to the frontend, and contribute to [**OpenTelemetry**](https://github.com/open-telemetry/opentelemetry-python-genai) so that when an LLM app is slow, expensive or wrong, you can see why.
+Software Engineer at **Standard Chartered** in Bangalore, NIT Trichy '24. I build RAG and agent systems from the data pipeline to the frontend, and contribute to [**OpenTelemetry**](https://github.com/open-telemetry/opentelemetry-python-genai) so that when an LLM app is slow, expensive or wrong, you can see why
 
 <a href="https://www.linkedin.com/in/shlok-upadhyay-521065104/"><img src="https://img.shields.io/badge/LinkedIn-425CC7?style=for-the-badge" alt="LinkedIn"></a>
 <a href="mailto:deep.upu9@gmail.com"><img src="https://img.shields.io/badge/Email-C2452F?style=for-the-badge" alt="Email"></a>
